@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /$
+Allow: /ru/$
+Allow: /en/$
+Allow: /_next/
+Allow: /fonts/
+Disallow: /
+
+Sitemap: https://l10guard.com/sitemap.xml
